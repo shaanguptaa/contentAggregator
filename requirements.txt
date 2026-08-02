@@ -1,3 +1,5 @@
 django
 feedparser
 nsetools
+gunicorn
+whitenoise
