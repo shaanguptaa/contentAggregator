@@ -20,5 +20,6 @@ urlpatterns = [
     path('', views.index),
     path('news/', include('news.urls')),
     path('tech/', include('tech.urls')),
-    path('stocks/', include('stocks.urls'))
+    path('stocks/', include('stocks.urls')),
+    path('health/', views.health_check, name='health'),
 ]
